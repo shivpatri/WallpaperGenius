@@ -1,0 +1,31 @@
+# Xcode build products
+build/
+DerivedData/
+Products/
+
+# Xcode per-user state
+*.xcuserstate
+*.xcscmblueprint
+xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# Swift Package Manager
+.build/
+
+# macOS metadata
+.DS_Store
+
+# Distribution artifacts
+*.dmg
+*.xcarchive
+*.ipa
+*.pkg
+
+# Local assistant/tool settings
+.gemini/
+WallpaperGenius/.gemini/
+
+# Local secrets and environment files
+.env
+.env.*

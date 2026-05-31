@@ -6,11 +6,78 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		ECBCFD8B2FC193F000B6E385 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = ECBCFD8A2FC193EF00B6E385 /* WidgetKit.framework */; };
+		ECBCFD8D2FC193F000B6E385 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = ECBCFD8C2FC193F000B6E385 /* SwiftUI.framework */; };
+		ECBCFD9A2FC193F200B6E385 /* WallpaperGeniusWidgetExtentionExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = ECBCFD882FC193EF00B6E385 /* WallpaperGeniusWidgetExtentionExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		ECBCFDA32FC194A100B6E385 /* WallpaperLearningCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECBCFDA12FC194A100B6E385 /* WallpaperLearningCard.swift */; };
+		ECBCFDA42FC194A100B6E385 /* WallpaperGeniusStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECBCFDA02FC194A100B6E385 /* WallpaperGeniusStore.swift */; };
+		ECBCFDA52FC194A100B6E385 /* WallpaperLearningCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECBCFDA12FC194A100B6E385 /* WallpaperLearningCard.swift */; };
+		ECBCFDA62FC194A100B6E385 /* WallpaperGeniusStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECBCFDA02FC194A100B6E385 /* WallpaperGeniusStore.swift */; };
+		ECCE4CF22FC53F2100B05EEC /* WallpaperGeniusConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECCE4CF12FC53F2100B05EEC /* WallpaperGeniusConstants.swift */; };
+		ECCE4CF32FC53F2100B05EEC /* WallpaperGeniusConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECCE4CF12FC53F2100B05EEC /* WallpaperGeniusConstants.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		ECBCFD982FC193F200B6E385 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = ECC22CA92FC1890200D04663 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = ECBCFD872FC193EF00B6E385;
+			remoteInfo = WallpaperGeniusWidgetExtentionExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		ECBCFD9F2FC193F200B6E385 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				ECBCFD9A2FC193F200B6E385 /* WallpaperGeniusWidgetExtentionExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		ECBCFD742FC193AB00B6E385 /* WallpaperGenius.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WallpaperGenius.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		ECBCFD882FC193EF00B6E385 /* WallpaperGeniusWidgetExtentionExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = WallpaperGeniusWidgetExtentionExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		ECBCFD8A2FC193EF00B6E385 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		ECBCFD8C2FC193F000B6E385 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		ECBCFDA02FC194A100B6E385 /* WallpaperGeniusStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WallpaperGeniusStore.swift; sourceTree = "<group>"; };
+		ECBCFDA12FC194A100B6E385 /* WallpaperLearningCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WallpaperLearningCard.swift; sourceTree = "<group>"; };
 		ECC22CB22FC1890200D04663 /* WallpaperGenius.saver */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WallpaperGenius.saver; sourceTree = BUILT_PRODUCTS_DIR; };
+		ECCE4CED2FC533AA00B05EEC /* WallpaperGeniusWidgetExtentionExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = WallpaperGeniusWidgetExtentionExtension.entitlements; sourceTree = "<group>"; };
+		ECCE4CF12FC53F2100B05EEC /* WallpaperGeniusConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WallpaperGeniusConstants.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		ECBCFD9B2FC193F200B6E385 /* Exceptions for "WallpaperGeniusWidgetExtention" folder in "WallpaperGeniusWidgetExtentionExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = ECBCFD872FC193EF00B6E385 /* WallpaperGeniusWidgetExtentionExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		ECBCFD752FC193AB00B6E385 /* WallpaperGeniusApp */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = WallpaperGeniusApp;
+			sourceTree = "<group>";
+		};
+		ECBCFD8E2FC193F000B6E385 /* WallpaperGeniusWidgetExtention */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				ECBCFD9B2FC193F200B6E385 /* Exceptions for "WallpaperGeniusWidgetExtention" folder in "WallpaperGeniusWidgetExtentionExtension" target */,
+			);
+			path = WallpaperGeniusWidgetExtention;
+			sourceTree = "<group>";
+		};
 		ECC22CB42FC1890200D04663 /* WallpaperGenius */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = WallpaperGenius;
@@ -19,6 +86,22 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		ECBCFD712FC193AB00B6E385 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ECBCFD852FC193EF00B6E385 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ECBCFD8D2FC193F000B6E385 /* SwiftUI.framework in Frameworks */,
+				ECBCFD8B2FC193F000B6E385 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		ECC22CAF2FC1890200D04663 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -29,10 +112,34 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		ECBCFD892FC193EF00B6E385 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				ECBCFD8A2FC193EF00B6E385 /* WidgetKit.framework */,
+				ECBCFD8C2FC193F000B6E385 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		ECBCFDA22FC194A100B6E385 /* WallpaperGeniusShared */ = {
+			isa = PBXGroup;
+			children = (
+				ECBCFDA02FC194A100B6E385 /* WallpaperGeniusStore.swift */,
+				ECBCFDA12FC194A100B6E385 /* WallpaperLearningCard.swift */,
+				ECCE4CF12FC53F2100B05EEC /* WallpaperGeniusConstants.swift */,
+			);
+			path = WallpaperGeniusShared;
+			sourceTree = "<group>";
+		};
 		ECC22CA82FC1890200D04663 = {
 			isa = PBXGroup;
 			children = (
+				ECCE4CED2FC533AA00B05EEC /* WallpaperGeniusWidgetExtentionExtension.entitlements */,
+				ECBCFDA22FC194A100B6E385 /* WallpaperGeniusShared */,
 				ECC22CB42FC1890200D04663 /* WallpaperGenius */,
+				ECBCFD752FC193AB00B6E385 /* WallpaperGeniusApp */,
+				ECBCFD8E2FC193F000B6E385 /* WallpaperGeniusWidgetExtention */,
+				ECBCFD892FC193EF00B6E385 /* Frameworks */,
 				ECC22CB32FC1890200D04663 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +148,8 @@
 			isa = PBXGroup;
 			children = (
 				ECC22CB22FC1890200D04663 /* WallpaperGenius.saver */,
+				ECBCFD742FC193AB00B6E385 /* WallpaperGenius.app */,
+				ECBCFD882FC193EF00B6E385 /* WallpaperGeniusWidgetExtentionExtension.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -58,6 +167,52 @@
 /* End PBXHeadersBuildPhase section */
 
 /* Begin PBXNativeTarget section */
+		ECBCFD732FC193AB00B6E385 /* WallpaperGeniusApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ECBCFD7E2FC193AD00B6E385 /* Build configuration list for PBXNativeTarget "WallpaperGeniusApp" */;
+			buildPhases = (
+				ECBCFD702FC193AB00B6E385 /* Sources */,
+				ECBCFD712FC193AB00B6E385 /* Frameworks */,
+				ECBCFD722FC193AB00B6E385 /* Resources */,
+				ECBCFD9F2FC193F200B6E385 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				ECBCFD992FC193F200B6E385 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				ECBCFD752FC193AB00B6E385 /* WallpaperGeniusApp */,
+			);
+			name = WallpaperGeniusApp;
+			packageProductDependencies = (
+			);
+			productName = WallpaperGeniusApp;
+			productReference = ECBCFD742FC193AB00B6E385 /* WallpaperGenius.app */;
+			productType = "com.apple.product-type.application";
+		};
+		ECBCFD872FC193EF00B6E385 /* WallpaperGeniusWidgetExtentionExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ECBCFD9C2FC193F200B6E385 /* Build configuration list for PBXNativeTarget "WallpaperGeniusWidgetExtentionExtension" */;
+			buildPhases = (
+				ECBCFD842FC193EF00B6E385 /* Sources */,
+				ECBCFD852FC193EF00B6E385 /* Frameworks */,
+				ECBCFD862FC193EF00B6E385 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				ECBCFD8E2FC193F000B6E385 /* WallpaperGeniusWidgetExtention */,
+			);
+			name = WallpaperGeniusWidgetExtentionExtension;
+			packageProductDependencies = (
+			);
+			productName = WallpaperGeniusWidgetExtentionExtension;
+			productReference = ECBCFD882FC193EF00B6E385 /* WallpaperGeniusWidgetExtentionExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 		ECC22CB12FC1890200D04663 /* WallpaperGenius */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = ECC22CBB2FC1890200D04663 /* Build configuration list for PBXNativeTarget "WallpaperGenius" */;
@@ -88,8 +243,15 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2650;
 				LastUpgradeCheck = 2650;
 				TargetAttributes = {
+					ECBCFD732FC193AB00B6E385 = {
+						CreatedOnToolsVersion = 26.5;
+					};
+					ECBCFD872FC193EF00B6E385 = {
+						CreatedOnToolsVersion = 26.5;
+					};
 					ECC22CB12FC1890200D04663 = {
 						CreatedOnToolsVersion = 26.5;
 					};
@@ -110,11 +272,27 @@
 			projectRoot = "";
 			targets = (
 				ECC22CB12FC1890200D04663 /* WallpaperGenius */,
+				ECBCFD732FC193AB00B6E385 /* WallpaperGeniusApp */,
+				ECBCFD872FC193EF00B6E385 /* WallpaperGeniusWidgetExtentionExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		ECBCFD722FC193AB00B6E385 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ECBCFD862FC193EF00B6E385 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		ECC22CB02FC1890200D04663 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -125,6 +303,26 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		ECBCFD702FC193AB00B6E385 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ECBCFDA32FC194A100B6E385 /* WallpaperLearningCard.swift in Sources */,
+				ECCE4CF32FC53F2100B05EEC /* WallpaperGeniusConstants.swift in Sources */,
+				ECBCFDA42FC194A100B6E385 /* WallpaperGeniusStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ECBCFD842FC193EF00B6E385 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ECBCFDA52FC194A100B6E385 /* WallpaperLearningCard.swift in Sources */,
+				ECCE4CF22FC53F2100B05EEC /* WallpaperGeniusConstants.swift in Sources */,
+				ECBCFDA62FC194A100B6E385 /* WallpaperGeniusStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		ECC22CAE2FC1890200D04663 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -134,7 +332,177 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		ECBCFD992FC193F200B6E385 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = ECBCFD872FC193EF00B6E385 /* WallpaperGeniusWidgetExtentionExtension */;
+			targetProxy = ECBCFD982FC193F200B6E385 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		ECBCFD7C2FC193AD00B6E385 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = WallpaperGeniusApp/WallpaperGeniusApp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 26FZ9M5NUB;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shivpatri.WallpaperGeniusApp;
+				PRODUCT_NAME = WallpaperGenius;
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		ECBCFD7D2FC193AD00B6E385 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = WallpaperGeniusApp/WallpaperGeniusApp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 26FZ9M5NUB;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shivpatri.WallpaperGeniusApp;
+				PRODUCT_NAME = WallpaperGenius;
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		ECBCFD9D2FC193F200B6E385 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = WallpaperGeniusWidgetExtentionExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 26FZ9M5NUB;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WallpaperGeniusWidgetExtention/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Wallpaper Genius";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shivpatri.WallpaperGeniusApp.WallpaperGeniusWidgetExtention;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		ECBCFD9E2FC193F200B6E385 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = WallpaperGeniusWidgetExtentionExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 26FZ9M5NUB;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = NO;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WallpaperGeniusWidgetExtention/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Wallpaper Genius";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shivpatri.WallpaperGeniusApp.WallpaperGeniusWidgetExtention;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
 		ECC22CB92FC1890200D04663 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -295,6 +663,24 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		ECBCFD7E2FC193AD00B6E385 /* Build configuration list for PBXNativeTarget "WallpaperGeniusApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ECBCFD7C2FC193AD00B6E385 /* Debug */,
+				ECBCFD7D2FC193AD00B6E385 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ECBCFD9C2FC193F200B6E385 /* Build configuration list for PBXNativeTarget "WallpaperGeniusWidgetExtentionExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ECBCFD9D2FC193F200B6E385 /* Debug */,
+				ECBCFD9E2FC193F200B6E385 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		ECC22CAC2FC1890200D04663 /* Build configuration list for PBXProject "WallpaperGenius" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
